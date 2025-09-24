@@ -5,64 +5,35 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>GameLux — Mercado Premium de Gaming em Segunda Mão</title>
   <link rel="stylesheet" href="styles.css" />
-  <meta name="description" content="GameLux — Compra e venda de produtos gaming de segunda mão com experiência premium e segura." />
 </head>
 <body class="light">
   <header class="site-header">
-    <div class="brand">GameLux</div>
-    <nav>
-      <a href="#" id="toggle-theme">Modo Escuro</a>
-      <a href="#" id="open-login">Entrar</a>
-      <a href="#" id="open-register" class="primary">Registar</a>
+    <div class="brand neon-text">GameLux</div>
+    <nav id="nav-links">
+      <a href="index.html">Início</a>
+      <a href="login.html" id="login-link">Entrar</a>
+      <a href="register.html" class="primary" id="register-link">Registar</a>
     </nav>
   </header>
 
   <main class="hero">
     <div class="hero-inner">
-      <h1><span class="gold">GameLux</span> — Mercado premium para hardware gaming em segunda mão</h1>
+      <h1 class="neon-text"><span class="gold">GameLux</span> — Mercado premium para hardware gaming em segunda mão</h1>
       <p>Venda e compre hardware selecionado com verificação e estilo. Só para membros — publique por uma quota mensal baixa.</p>
       <div class="cta">
-        <a href="#" id="cta-register" class="btn btn-lg">Registe-se e publique</a>
+        <a href="register.html" id="cta-register" class="btn btn-lg">Registe-se e publique</a>
         <a href="#explore" class="btn btn-outline">Explorar produtos</a>
       </div>
     </div>
   </main>
 
-  <section id="features" class="section features">
-    <h2>Porquê o GameLux?</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Experiência Premium</h3>
-        <p>Design luxuoso, UX cuidada e foco na confiança entre comprador e vendedor.</p>
-      </div>
-      <div class="card">
-        <h3>Só membros</h3>
-        <p>Apenas utilizadores registados podem comprar. Vendedores pagam uma pequena quota mensal para publicar.</p>
-      </div>
-      <div class="card">
-        <h3>Verificação e Segurança</h3>
-        <p>Perfis verificados, chat seguro entre utilizadores e políticas claras de devolução.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="pricing" class="section pricing">
-    <h2>Plano Premium</h2>
-    <div class="pricing-card">
-      <div class="price">€4<span class="per">/mês</span></div>
-      <p>Publique até 10 anúncios. Suporte prioritário. Destaque nos resultados.</p>
-      <button id="subscribe-btn" class="btn">Assinar Premium</button>
-    </div>
-  </section>
-
   <section id="explore" class="section explore">
-    <h2>Produtos em destaque</h2>
+    <h2 class="neon-text">Produtos em destaque</h2>
     <div id="product-list" class="product-list">
-      <!-- produto de exemplo -->
       <article class="product">
         <img src="assets/placeholder.png" alt="GPU premium" />
         <div>
-          <h3>GPU RTX 3080 — Estado: Bom</h3>
+          <h3 class="neon-text">GPU RTX 3080 — Estado: Bom</h3>
           <p class="meta">Vendedor: LuxSeller • €450</p>
           <button class="btn small buy-btn" data-id="1">Comprar</button>
         </div>
@@ -73,32 +44,6 @@
   <footer class="site-footer">
     <p>&copy; <span id="year"></span> GameLux — Todos os direitos reservados.</p>
   </footer>
-
-  <!-- Login / Register modals (simples, frontend-only mock) -->
-  <div class="modal" id="modal-auth" aria-hidden="true">
-    <div class="modal-content">
-      <button class="close" id="close-modal">&times;</button>
-      <div id="auth-forms">
-        <form id="form-login" class="auth-form">
-          <h3>Entrar</h3>
-          <label>Email<input type="email" id="login-email" required></label>
-          <label>Senha<input type="password" id="login-pass" required></label>
-          <button class="btn" type="submit">Entrar</button>
-        </form>
-
-        <form id="form-register" class="auth-form hidden">
-          <h3>Registar</h3>
-          <label>Nome<input type="text" id="reg-name" required></label>
-          <label>Email<input type="email" id="reg-email" required></label>
-          <label>Senha<input type="password" id="reg-pass" required></label>
-          <label>Sou vendedor? <input type="checkbox" id="reg-seller"></label>
-          <button class="btn" type="submit">Criar conta</button>
-        </form>
-
-        <div id="auth-msg" class="auth-msg"></div>
-      </div>
-    </div>
-  </div>
 
   <script src="app.js"></script>
 </body>

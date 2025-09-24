@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — GameLux</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="brand neon-text">GameLux</div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="register.html" class="primary">Registar</a>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <h1 class="neon-text">Entrar</h1>
+    <form id="login-form" class="auth-form">
+      <label>Email:</label>
+      <input type="email" id="login-email" required />
+      <label>Password:</label>
+      <input type="password" id="login-password" required />
+      <button type="submit" class="btn btn-lg">Entrar</button>
+    </form>
+    <p class="form-footer">Ainda não tem conta? <a href="register.html">Registe-se</a></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
